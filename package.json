@@ -1,0 +1,29 @@
+{
+  "name": "qa-playwright-saucedemo",
+  "version": "1.0.0",
+  "description": "E2E test suite for Sauce Demo using Playwright — QA portfolio by Marlon Del Castillo",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.saucedemo.com"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "automation",
+    "e2e-testing",
+    "saucedemo"
+  ],
+  "author": "Marlon Del Castillo",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0"
+  }
+}
